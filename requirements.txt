@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai==0.28
+twilio
+python-dotenv
+python-multipart
+pandas
+numpy
+google-cloud-storage
+sentence-transformers

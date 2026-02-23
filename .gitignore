@@ -1,0 +1,47 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Editor configs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets and keys
+*.json
+*.key
+*.pem
+.env
+whatappbot4accounting-ce1a980b3612.json..secret
+README.md.secrete
+*secret
+
+# Data and build artifacts
+embeddings.npy
+produced_files/
+saved/
+*.npy
+*.csv
+synthetic_dataset_russian_accounting/
+norm_acty/
+
+# Logs
+logs/
+*.log
+
+# Misc
+*del*.py
+files.zip
